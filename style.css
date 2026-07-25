@@ -1,0 +1,73 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: #112a46;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  /* this will set min height of body to 100%of vh with this, these flex prop center will also enhance */
+}
+.container {
+  background-color: ivory;
+  color: #0f172a;
+  display: flex;
+  flex-direction: column;
+  min-height: max-content;
+  min-width: 30vw;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  overflow: visible;
+}
+.dropdown {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  gap: 15px;
+  margin: 1rem 0;
+}
+
+.dropdown select {
+  flex: 1;
+  min-width: 100pxx;
+  padding: 8px;
+  cursor: pointer;
+}
+form {
+  min-width: 25vw;
+  margin: 2rem 0 2rem 0;
+  font-size: 1.3rem;
+  color: #475569;
+  font-weight: bold;
+}
+input,
+select,
+button {
+  padding: 6px;
+  width: 100%;
+  border: 2px solid #bbd3d5;
+  border-radius: 6px;
+  font-size: inherit; /*since browser protects these form elements to resize as per parent(form) that's why font-size :inherit is mentioned */
+}
+
+.msg {
+  text-align: center;
+  margin: 2rem 0 2rem 0;
+}
+button {
+  margin: 1rem 0 0.5rem 0;
+  background-color: #1b365d;
+  color: #ffffff;
+}
+
+.select-container {
+  display: flex;
+  font-size: small;
+  height: 2rem;
+}
